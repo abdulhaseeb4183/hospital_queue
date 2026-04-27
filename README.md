@@ -45,3 +45,10 @@ This system is designed to streamline patient registration and queue management 
 
 ## 📝 License
 This project is open-source and available under the [MIT License](LICENSE).
+
+**ScreenShots**
+<img width="1918" height="1079" alt="Screenshot 2026-04-27 192257" src="https://github.com/user-attachments/assets/3e1348e9-0b9a-479b-9e2f-1643a5ce717a" />
+<img width="1004" height="753" alt="Screenshot 2026-04-27 192442" src="https://github.com/user-attachments/assets/a2c4d801-b5c3-422d-9911-7f0d06872a9f" />
+<img width="755" height="698" alt="Screenshot 2026-04-27 192513" src="https://github.com/user-attachments/assets/83fe762d-b7a6-4560-9870-f6bcb62d6e52" />
+
+
